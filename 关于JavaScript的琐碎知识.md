@@ -27,4 +27,6 @@ setName(person);
 
 console.log(person.name);
    ```
-具体可以看这个[demo](http://pythontutor.com/visualize.html#code=var+person+%3D+new+Object(%29%3B%0A%0Afunction+setName(obj%29+%7B%0A++obj.name+%3D+'dreamapple'%3B%0A++obj+%3D+new+Object(%29%3B+//+%E6%AD%A4%E6%97%B6obj%E7%9A%84%E5%80%BC%E6%9B%B4%E6%8D%A2%E6%88%90%E4%BA%86%E6%96%B0%E7%9A%84%E5%86%85%E5%AD%98%E5%9C%B0%E5%9D%80%0A++obj.name+%3D+'happy'%3B%0A%7D%0A%0AsetName(person%29%3B%0A%0Aconsole.log(person.name%29%3B%0A&mode=display&origin=opt-frontend.js&cumulative=false&heapPrimitives=false&textReferences=false&py=js&rawInputLstJSON=%5B%5D&curInstr=4)
+具体可以看这个[demo][1]
+
+[1]: http://pythontutor.com/visualize.html#code=var+person+%3D+new+Object(%29%3B%0A%0Afunction+setName(obj%29+%7B%0A++obj.name+%3D+'dreamapple'%3B%0A++obj+%3D+new+Object(%29%3B+//+%E6%AD%A4%E6%97%B6obj%E7%9A%84%E5%80%BC%E6%9B%B4%E6%8D%A2%E6%88%90%E4%BA%86%E6%96%B0%E7%9A%84%E5%86%85%E5%AD%98%E5%9C%B0%E5%9D%80%0A++obj.name+%3D+'happy'%3B%0A%7D%0A%0AsetName(person%29%3B%0A%0Aconsole.log(person.name%29%3B%0A&mode=display&origin=opt-frontend.js&cumulative=false&heapPrimitives=false&textReferences=false&py=js&rawInputLstJSON=%5B%5D&curInstr=4
